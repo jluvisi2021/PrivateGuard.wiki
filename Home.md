@@ -126,7 +126,7 @@ Right-Clicking on an entry allows you to Edit, Remove, Copy Username or Copy Pas
 ### How Secure is this program?
 The program uses 256-bit encryption with the Microsoft Crypto Stream method with a Symmetric Key.\
 Each program file is encrypted using the key you give it.\
-For more information check out Cipher.cs in the PG_Data folder.\
+For more information check out [Cipher.cs](https://github.com/jluvisi2021/PrivateGuard/blob/master/PrivateGuard/PrivateGuard/PG_Data/Cipher.cs) in the PG_Data folder.\
 ### What happens if I forget my File Key?
 You can no longer access your file.\
 It is recommended you email yourself the key, text yourself, or even store it somewhere secure physically so it is not lost.
