@@ -10,11 +10,11 @@ Make sure to check out this YouTube video at (LINK) which also explains how to p
 (3. Install the application by running the Setup.exe file after extracting.
 ## **In the main menu**
 In the main menu you will see an image similar to this.\
-![](https://cdn.discordapp.com/attachments/735187062411755611/735187076429119628/Capture.PNG)\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735204417879408770/Capture.PNG)\
 _Here you can:_\
 **Drag the program by moving the Gray top bar.**\
 **Exit or minimize the program using the "X" or "-" buttons**\
-**Go to the GitHub Source code by clicking the "GitHub Source Hyperlink"**\
+**Go to the GitHub Source code by clicking the "GitHub Source Hyperlink"**
 ## Create a new file.
 When you open the program for the first time you will need to create a new passwords manager file (.pgm).\
 Create this file by clicking the "New File" button.\
@@ -31,7 +31,7 @@ _When you have finished click "Finish" and you will be asked to save the file at
 _Each password encrypts the file differently._\
 **Click the "Select" option to navigate to where you saved your .pgm file.**\
 **After that click "Open File".**\
-Entering the wrong password will throw an error.\
+Entering the wrong password will throw an error.
 ## How to use the Database
 **Once you have finished creating your Database and have logged in you will get a screen similar to this.**
 ![](https://cdn.discordapp.com/attachments/735187062411755611/735190508762300416/Capture.PNG)
