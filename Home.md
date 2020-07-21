@@ -11,6 +11,7 @@ Make sure to check out this YouTube video at (LINK) which also explains how to p
 **IMPORTANT:** _If your antivirus is detecting the file as a virus, it is a false positive. The file is completely safe.\
 PROOF:
 [Virus Total](https://cdn.discordapp.com/attachments/735187062411755611/735208404729200660/Capture.PNG)
+(Your also free to check the file yourself)
 ## **In the main menu**
 In the main menu you will see an image similar to this.\
 ![](https://cdn.discordapp.com/attachments/735187062411755611/735204417879408770/Capture.PNG)\
