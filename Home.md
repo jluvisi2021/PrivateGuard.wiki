@@ -35,4 +35,103 @@ Entering the wrong password will throw an error.\
 ## How to use the Database
 **Once you have finished creating your Database and have logged in you will get a screen similar to this.**
 ![](https://cdn.discordapp.com/attachments/735187062411755611/735190508762300416/Capture.PNG)
-### 
+### Add a new Database Entry
+**Go to Edit -> Add Entry**\
+**A new screen will appear similar to this.**\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735191207516438548/Capture.PNG)\
+**Fill out the Username Field with what your sites username is (Usually an email)**
+**Fill out the Password Field with the sites password.**\
+_The Password Strength bar is an indicator on how strong your password is. Its value depends on various factors. Your password strength bar does not need to be maxed out to save an entry but it is heavily recommended that it be at least half full._\
+**Fill out the "Notes" Field with whatever you need to identify that this password belongs to this specific site or any other important information. There is a limit to how long the notes can be.**\
+**_Example Add Entry Window_**\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735192189994532945/Capture.PNG)\
+**When you have finished click "Submit"**\
+**Your entry will be parsed into the Database table.**\
+**Before you do anything else now that you have added an entry you should save your file.**\
+_Go to File -> Save_\
+_The time it takes to save a file varies greatly depending on how many entries you have._\
+### Removing an Entry
+**You can remove an entry by clicking the remove option (Edit -> Remove) or by Right Clicking the entry and going to "Remove"**
+### Copy a Password or Username from an Entry.
+**To copy the password or username from your new entry _Right Click_ and then click "Copy Password" or "Copy Username"**
+### Edit an existing entry
+**Right Click on an entry and then click "Edit" or select the entry and then go to Edit -> "Edit Entry"**\
+The edit entry window will fill in with the current data of your entry.
+### Duplicate an Entry
+**To duplicate an entry go to "Edit -> Duplicate".**\
+_Your entry will be duplicated and have the same values as the original but have a different ID. All entries in the database have a unique ID._
+## Saving Files (File Tab)
+### "Save" Option
+Clicking _Save_ will overwrite the existing password database file and replace it with the new database entries. The save option will automatically encrypt the data with your private key.
+### "Save As" Option
+Clicking the _Save As_ option will allow you to chose a different encryption key and different file location.\
+Selecting this option will not overwrite the existing password database file.\
+Your new file key, if you chose to make one, will have to follow the standard file key rules.
+### "Export As Text" Option
+The _Export As Text_ option allows you to export all the data in your database to a standard .txt document for Windows.\
+When exported the document will look similar to this:\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735195778011758662/Capture.PNG)\
+All passwords exported to text are unencrypted so be careful with them.
+### "Exit" Option
+Selecting the _Exit_ Option will return you to the main menu instead of closing the program.
+## Utilities & Support (Utilities Tab)
+### "Generate Password" Option
+Selecting the _Generate Password_ option will open up a new window where you can generate a password with specific values.\
+Password Options:\
+* Capital Letters (ABCDEFGHIJKLMNOPQRSTUVWXYZ)
+* Special Symbols (!@#$%^&*()[]{}:;<>)
+* Numbers (123456789)\
+Slide the "Password Length" slider to determine the size of your Password.\
+Clicking "Generate" will put the newly generated password below where you can Copy-Paste it.\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735197173880193024/Capture.PNG)
+### "Help (Github Wiki)" Option
+Clicking this option will bring you here.
+### "Report Issue" Option
+Selecting _Report Issue_ will open up a new window where you type in the specific issue and whether or not the issue prevents you from accessing your passwords.\
+After you have finished typing in your issue click "Report Issue" and a specified text block will be copied to your clipboard.\
+Next email jprivateguard@gmail.com with the Subject "Private Guard Issue"\
+For the body just paste in what is on your clipboard (CTRL+V)\
+_**Example:**_\
+![](https://cdn.discordapp.com/attachments/735187062411755611/735198845830692874/Capture.PNG)
+## Settings Tab
+### "Disable Idle Timer" Option
+Selecting the _Disable Idle Timer_ option will disable the idle timer in your program.\
+You can enable the idle timer again by selecting the option again.\
+The status of the Idle Timer is **SAVED** so restarting the program will save your option.\
+### _What is the Idle Timer?_
+The idle timer is a function of the program that automatically closes the Database if you idle (no mouse movement) from 1:30 to 2 minutes straight.\
+You can disable this but it is a security risk as it does leave your passwords exposed.
+### "Font" Option
+Selecting the _Font_ option will open another mini menu where you can select what font you want.\
+Your selecting font is saved in the program so restarting it will have the same font.\
+The font does not effect the main menu.
+### "Font Size" Option
+Selecting the _Font Size_ option will open another mini menu where you can select the specific font size you want.\
+There are four font sizes, _8px, 12px, 16px, 20px._\
+Your font size is saved in the program so restarting it will keep the same font.
+## Shortcuts & Right Click functionality
+### Shortcuts
+* CTRL+S -> Save
+* CTRL+T -> Export as Text
+* CTRL+E -> Add Entry
+* CTRL+X -> Remove Entry
+* CTRL+W -> Edit Entry
+* CTRL+L -> Duplicate Entry
+* CTRL+P -> Disable/Enable Idle Timer
+* CTRL+(+) -> Increase Font
+* CTRL+(-) -> Decrease Font
+### Right Click Functionality
+Right-Clicking on an entry allows you to Edit, Remove, Copy Username or Copy Password from it.
+## Other Information
+### How Secure is this program?
+The program uses 256-bit encryption with the Microsoft Crypto Stream method with a Symmetric Key.\
+Each program file is encrypted using the key you give it.\
+For more information check out Cipher.cs in the PG_Data folder.\
+### What happens if I forget my File Key?
+You can no longer access your file.\
+It is recommended you email yourself the key, text yourself, or even store it somewhere secure physically so it is not lost.
+### Future Planned Updates?
+**Planned in the Future**
+1. _Auto Save_
+2. _Color Themes_
+3. _Multithreading Support (Saving, Opening files)_
