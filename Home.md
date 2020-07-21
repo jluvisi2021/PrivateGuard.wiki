@@ -1,5 +1,8 @@
 # Welcome to the PrivateGuard wiki!
-**!**(This Wiki page is still under active construction!)
+_Download:_
+1. http://www.mediafire.com/file/9ts2bm5mc1r6wz8/Private_Guard_%2528v1.0.1-BETA%2529.zip/file
+2. https://mega.nz/file/SQoXnAyC#2cJc01OiNHJzVAx18iLdICp8fIE1aDUu6Izz9ipbR-k
+3. https://drive.google.com/file/d/13jeSCTbu7UT-d_Gxda-ghNl_xUVbh_H_/view?usp=sharing\
 ***
 Welcome to the Private Guard Password Manager for Windows 10.\
 This Wiki page is dedicated to properly using the password manager.\
@@ -7,10 +10,10 @@ Make sure to check out this YouTube video at (LINK) which also explains how to p
 ## **How to get started:**
 (1. Start by downloading the program ZIP file from either Media Fire or Mega.nz.\
 (2. If neither of these options work try downloading it from Google Drive.\
-(3. Install the application by running the Setup.exe file after extracting.
-**IMPORTANT:** _If your antivirus is detecting the file as a virus, it is a false positive. The file is completely safe.\
+(3. Install the application by running the Setup.exe file after extracting.\
+**IMPORTANT:** _If your antivirus is detecting the file as a virus, it is a false positive. The file is completely safe._\
 PROOF:
-[Virus Total](https://cdn.discordapp.com/attachments/735187062411755611/735208404729200660/Capture.PNG)
+[Virus Total](https://cdn.discordapp.com/attachments/735187062411755611/735208404729200660/Capture.PNG)\
 (Your also free to check the file yourself)
 ## **In the main menu**
 In the main menu you will see an image similar to this.\
