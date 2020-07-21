@@ -3,7 +3,7 @@
 ***
 Welcome to the Private Guard Password Manager for Windows 10.\
 This Wiki page is dedicated to properly using the password manager.\
-Make sure to check out this YouTube video at (LINK) which also explains how to properly use the password manager with visual representation.\
+Make sure to check out this YouTube video at (LINK) which also explains how to properly use the password manager with visual representation.
 ## **How to get started:**
 (1. Start by downloading the program ZIP file from either Media Fire or Mega.nz.\
 (2. If neither of these options work try downloading it from Google Drive.\
