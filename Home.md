@@ -142,3 +142,4 @@ It is recommended you email yourself the key, text yourself, or even store it so
 1. _Auto Save_
 2. _Color Themes_
 3. ~~_Multithreading Support (Saving, Opening files)_~~ ✅ 
+4. Make font themes go through different windows.
