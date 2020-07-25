@@ -139,7 +139,7 @@ You can no longer access your file.\
 It is recommended you email yourself the key, text yourself, or even store it somewhere secure physically so it is not lost.
 ### Future Planned Updates?
 **Planned in the Future**
-1. _Auto Save_
+1. ~~_Auto Save_~~ ✅
 2. _Color Themes_
 3. ~~_Multithreading Support (Saving, Opening files)_~~ ✅ 
 4. ~~Make font themes go through different windows.~~ ✅ 
