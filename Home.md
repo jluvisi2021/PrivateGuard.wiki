@@ -141,23 +141,24 @@ It is recommended you email yourself the key, text yourself, or even store it so
 Regenerating the settings file is a common thing you must do if you frequently update Private Guard. Some updates of Private Guard change how the settings.bin file works.\
 If you get this message:\
 ![](https://cdn.discordapp.com/attachments/735187062411755611/736828709956354068/Capture.PNG)\
-Then here is what you must do:\
-1. Go into the %appdata% directory on windows. Type %appdata% in the "Type to search area" in windows 10 (bottom left).\
-2. Go into the "Private Guard" directory.\
-3. Delete the settings.bin file. (This will remove all of your previous settings such as font, text size, auto save, etc).\
-4. Open Private Guard again.\
+Then here is what you must do:
+1. Go into the %appdata% directory on windows. Type %appdata% in the "Type to search area" in windows 10 (bottom left).
+2. Go into the "Private Guard" directory.
+3. Delete the settings.bin file. (This will remove all of your previous settings such as font, text size, auto save, etc).
+4. Open Private Guard again.
+\
 **If you want to save your settings then follow these steps.**
-Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.\
-1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended).\
-2. Copy all of the text in the settings.bin file.\
-3. Paste that text in a different document.\
-4. Delete your settings.bin file.\
-5. Open Private Guard and log in.\
-6. Close Private Guard.\
-7. Open the settings.bin file.\
+Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.
+1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended).
+2. Copy all of the text in the settings.bin file.
+3. Paste that text in a different document.
+4. Delete your settings.bin file.
+5. Open Private Guard and log in.
+6. Close Private Guard.
+7. Open the settings.bin file.
 8. Delete all the text above and including the last text line of your old settings file.\
-9. Foe example if the last line of your old settings file was "AUTO_SAVE: Enabled" then delete all the text above (and including) that line (in the new file).\
-10. Save and close the settings.bin file.\
+9. Foe example if the last line of your old settings file was "AUTO_SAVE: Enabled" then delete all the text above (and including) that line (in the new file).
+10. Save and close the settings.bin file.
 
 
 ### Future Planned Updates?
