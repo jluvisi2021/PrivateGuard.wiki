@@ -128,6 +128,9 @@ You can reset the values to there defaults by clicking the reset button.\
 All values are saved in the settings.bin file so they don't erase on restart, etc.\
 Currently Supported: Font, Database background.\
 To be added: Separate Text Type color.
+Example of changing colors:
+![](https://cdn.discordapp.com/attachments/735187062411755611/736832090724892692/Capture.PNG)\
+![](https://cdn.discordapp.com/attachments/735187062411755611/736832369163501618/Capture.PNG)
 ## Shortcuts & Right Click functionality
 ### Shortcuts
 * CTRL+S -> Save
