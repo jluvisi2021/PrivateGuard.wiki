@@ -116,6 +116,18 @@ The font does not effect the main menu.
 Selecting the _Font Size_ option will open another mini menu where you can select the specific font size you want.\
 There are four font sizes, _8px, 12px, 16px, 20px._\
 Your font size is saved in the program so restarting it will keep the same font.
+### "Auto Save" Option
+Enable or Disable Auto Save (>=1.0.5).\
+Auto Save automatically saves your file around every 2-4 minutes.\
+Auto Save WILL NOT save your file if it is over the recommended file limit.
+### "Change Color Theme" Option
+Opens a new window where you can change the color theme for your application.\
+Each of the supported color options use RGB values to adjust them.\
+You can see the sample of what your color looks like on the right.\
+You can reset the values to there defaults by clicking the reset button.\
+All values are saved in the settings.bin file so they don't erase on restart, etc.\
+Currently Supported: Font, Database background.\
+To be added: Separate Text Type color.
 ## Shortcuts & Right Click functionality
 ### Shortcuts
 * CTRL+S -> Save
@@ -148,7 +160,7 @@ Then here is what you must do:
 4. Open Private Guard again.\
 \
 **If you want to save your settings then follow these steps.**\
-Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.\
+Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.
 1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended). (If you already deleted the file go into the directory and CTRL+Z or get it from recycle bin.)
 2. Copy all of the text in the settings.bin file.
 3. Paste that text in a different document.
@@ -156,7 +168,7 @@ Saving your settings is not neccessary but it is understandable if you do not wa
 5. Open Private Guard and log in.
 6. Close Private Guard.
 7. Open the settings.bin file.
-8. Delete all the text above and including the last text line of your old settings file.\
+8. Delete all the text above and including the last text line of your old settings file.
 9. Foe example if the last line of your old settings file was "AUTO_SAVE: Enabled" then delete all the text above (and including) that line (in the new file).
 10. Save and close the settings.bin file.
 
