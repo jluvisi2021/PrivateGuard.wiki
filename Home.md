@@ -149,7 +149,7 @@ Then here is what you must do:
 \
 **If you want to save your settings then follow these steps.**\
 Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.\
-1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended).
+1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended). (If you already deleted the file go into the directory and CTRL+Z or get it from recycle bin.)
 2. Copy all of the text in the settings.bin file.
 3. Paste that text in a different document.
 4. Delete your settings.bin file.
