@@ -145,10 +145,10 @@ Then here is what you must do:
 1. Go into the %appdata% directory on windows. Type %appdata% in the "Type to search area" in windows 10 (bottom left).
 2. Go into the "Private Guard" directory.
 3. Delete the settings.bin file. (This will remove all of your previous settings such as font, text size, auto save, etc).
-4. Open Private Guard again.
+4. Open Private Guard again.\
 \
-**If you want to save your settings then follow these steps.**
-Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.
+**If you want to save your settings then follow these steps.**\
+Saving your settings is not neccessary but it is understandable if you do not want to enter all of your settings again.\
 1. Before completing Step #3 open settings.bin with a text editor such as Notepad++ (recommended).
 2. Copy all of the text in the settings.bin file.
 3. Paste that text in a different document.
