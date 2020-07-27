@@ -131,6 +131,15 @@ To be added: Separate Text Type color.
 Example of changing colors:
 ![](https://cdn.discordapp.com/attachments/735187062411755611/736832090724892692/Capture.PNG)\
 ![](https://cdn.discordapp.com/attachments/735187062411755611/736832369163501618/Capture.PNG)
+### "Dark Mode" Option
+Selecting this option will allow you to switch into Dark Mode.\
+Dark Mode is a custom theme that edits almost all the visual aspects of Private Guard.\
+Enabling dark mode will disable your current custom color theme (but not remove it).\
+If you want to disable dark mode you will need to "reload" the program.\
+After you reload your older custom color theme will appear again.\
+_**Dark theme is currently in BETA mode and there are known bugs that are being worked on!**_\
+**Dark Theme Example:**
+![](https://cdn.discordapp.com/attachments/735187062411755611/737136071498006648/Capture.PNG)
 ## Shortcuts & Right Click functionality
 ### Shortcuts
 * CTRL+S -> Save
@@ -152,6 +161,8 @@ For more information check out [Cipher.cs](https://github.com/jluvisi2021/Privat
 ### What happens if I forget my File Key?
 You can no longer access your file.\
 It is recommended you email yourself the key, text yourself, or even store it somewhere secure physically so it is not lost.
+### Can I change my private key?
+Yes, all you need to do is go to "File" -> "Save as" and then select "yes". You will then be given a window where you can input a new file key.
 ### How to: Regenerate Settings File
 Regenerating the settings file is a common thing you must do if you frequently update Private Guard. Some updates of Private Guard change how the settings.bin file works.\
 If you get this message:\
