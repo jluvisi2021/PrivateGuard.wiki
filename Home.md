@@ -9,7 +9,7 @@ Make sure to check out this YouTube video at (LINK) which also explains how to p
 (3. Install the application by running the Setup.exe file after extracting.\
 **IMPORTANT:** _If your antivirus is detecting the file as a virus, it is a false positive. The file is completely safe._\
 PROOF:
-[Virus Total](https://cdn.discordapp.com/attachments/735187062411755611/735208404729200660/Capture.PNG)\
+[Virus Total]https://www.virustotal.com/gui/file/ed1b310aa9d28eb59aa47556fb89c57a8c29d44397c437c03cb9eac6abcf676e/detection\
 (Your also free to check the file yourself)
 ## **In the main menu**
 In the main menu you will see an image similar to this.\
